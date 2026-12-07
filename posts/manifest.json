@@ -816,6 +816,77 @@
       "autoCreated": true,
       "postedAt": "2026-11-27T18:10:08.009Z",
       "instagramMediaId": "17916185829511646"
+    },
+    {
+      "id": 50,
+      "exportFolder": "post50",
+      "folder": "post50_tochigi-shrines",
+      "type": "region",
+      "topic": "栃木県の神社、何社知っていますか？",
+      "status": "ready",
+      "caption": "栃木県には、まだ知らない神社があるかもしれません。\n\n地図を開いて、気になる神社を探してみませんか。\n名前からでも、地図からでも、気になる神社を見つけられます。\n\n今回の画面は、実際に「日光東照宮」で検索した様子です。\n気になる神社と出会えたら、保存しておいてくださいね。",
+      "hashtags": "#神社 #神社めぐり #神社巡り #御朱印 #御朱印巡り #御朱印帳 #栃木神社 #日光東照宮 #栃木観光 #栃木お出かけ #栃木神社めぐり #パワースポット #国内旅行 #お出かけスポット #神社アプリ #JinjaApp #shrine #japan #tochigi",
+      "queueHint": {
+        "prefecture": "栃木県",
+        "prefectureTag": "tochigi"
+      },
+      "autoCreated": true,
+      "shrineUrl": "https://shrine-map-zeta.vercel.app/shrines/d5b1774b-faee-4359-bce3-0abac74e84c5"
+    },
+    {
+      "id": 51,
+      "exportFolder": "post51",
+      "folder": "post51_gunma-shrines",
+      "type": "region",
+      "topic": "群馬県の神社、何社知っていますか？",
+      "status": "ready",
+      "caption": "群馬県には、まだ知らない神社があるかもしれません。\n\n地図を開いて、気になる神社を探してみませんか。\n名前からでも、地図からでも、気になる神社を見つけられます。\n\n今回の画面は、実際に「貫前神社」で検索した様子です。\n気になる神社と出会えたら、保存しておいてくださいね。",
+      "hashtags": "#神社 #神社めぐり #神社巡り #御朱印 #御朱印巡り #御朱印帳 #群馬神社 #貫前神社 #群馬観光 #群馬お出かけ #群馬神社めぐり #パワースポット #国内旅行 #お出かけスポット #神社アプリ #JinjaApp #shrine #japan #gunma",
+      "queueHint": {
+        "prefecture": "群馬県",
+        "prefectureTag": "gunma"
+      },
+      "autoCreated": true,
+      "shrineUrl": "https://shrine-map-zeta.vercel.app/shrines/27d8da40-2c34-4c12-83e1-30f296f8db64"
+    },
+    {
+      "id": 52,
+      "exportFolder": "post52",
+      "folder": "post52_ibaraki-shrines",
+      "type": "region",
+      "topic": "茨城県の神社、何社知っていますか？",
+      "status": "ready",
+      "caption": "茨城県には、まだ知らない神社があるかもしれません。\n\n地図を開いて、気になる神社を探してみませんか。\n名前からでも、地図からでも、気になる神社を見つけられます。\n\n今回の画面は、実際に「鹿島神宮」で検索した様子です。\n気になる神社と出会えたら、保存しておいてくださいね。",
+      "hashtags": "#神社 #神社めぐり #神社巡り #御朱印 #御朱印巡り #御朱印帳 #茨城神社 #鹿島神宮 #茨城観光 #茨城お出かけ #茨城神社めぐり #パワースポット #国内旅行 #お出かけスポット #神社アプリ #JinjaApp #shrine #japan #ibaraki",
+      "queueHint": {
+        "prefecture": "茨城県",
+        "prefectureTag": "ibaraki"
+      },
+      "autoCreated": true,
+      "shrineUrl": "https://shrine-map-zeta.vercel.app/shrines/fbaf2a5e-3f5a-417e-9f71-85faca448d55"
+    },
+    {
+      "id": 53,
+      "exportFolder": "post53",
+      "folder": "post53_tochigi-gunma-ibaraki-boshu",
+      "type": "boshu",
+      "topic": "栃木・群馬・茨城の神社様へ。",
+      "status": "ready",
+      "caption": "栃木・群馬・茨城の神社様へ。\n\n神社の情報を、参拝者にもっと届けませんか。\n地図で見つけてもらい、訪れてもらい、参拝の記録を残してもらう。\n掲載後の情報は、神社様と一緒に育てていきます。\n\n・電子御朱印に興味がある\n・アプリへの掲載について聞きたい\n・新しい参拝者との接点を作りたい\n\nそんな神社様は、お気軽にDMください。\n新しい神社めぐりの形を、一緒に作っていけたら嬉しいです。",
+      "hashtags": "#神社 #神社様 #栃木神社 #群馬神社 #茨城神社 #電子御朱印 #御朱印 #神社関係者 #神社アプリ #JinjaApp #神社DX #パートナー募集 #社務所 #神社めぐり",
+      "queueHint": {
+        "regions": [
+          "栃木",
+          "群馬",
+          "茨城"
+        ],
+        "referencePosts": [
+          50,
+          51,
+          52
+        ]
+      },
+      "autoCreated": true
     }
   ]
 }
